@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Gru's Lair</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/interaction.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="main-navigation">
+            <span class="hamburger-icon" onclick="toggleMenu()"></span>
+
+            <nav id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="aboutme.html">About Me</a>
+                <a href="resume.html">Resume</a>
+                <a href="contactme.html">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h2>Contact</h2>
+    </section>
+
+    <main class="content">
+
+        <section class="contact-intro">
+            <p>Feel free to contact me using this form!</p>
+        </section>
+
+        <section class="contact-form">
+            <form action="https://formsubmit.co/el/fakazu" method="POST">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Your name...">
+
+                <label for="email">Your Email</label>
+                <input type="text" id="email" name="email" placeholder="Your email...">
+
+                <label for="subject">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write something..." style="height:200px"></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+
+</body>
+</html>
